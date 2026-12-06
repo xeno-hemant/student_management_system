@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attendance Register</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <div class="mark"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></div>
+      <div><b>Attendance Register</b><span>Academic year 2026–27</span></div>
+    </div>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#dashboard" data-v="dashboard"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="8" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="5" rx="1.5"/><rect x="13.5" y="11.5" width="7" height="9" rx="1.5"/><rect x="3.5" y="14.5" width="7" height="6" rx="1.5"/></svg>Dashboard</a>
+      <a href="#mark" data-v="mark"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 12.2l2.7 2.7L16.2 9.4"/></svg>Mark attendance</a>
+      <a href="#students" data-v="students"><svg viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.8 20c.5-3.6 3-5.5 6.2-5.5s5.7 1.9 6.2 5.5"/><path d="M16 5.3a3.4 3.4 0 010 6.4M18.6 14.8c1.5.7 2.4 2.3 2.6 4.6"/></svg>Students</a>
+      <a href="#reports" data-v="reports"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M9 9.5v10M15 9.5v10"/></svg>Monthly report</a>
+    </nav>
+    <div class="side-foot">Records are saved in this browser on this device.<br>Late counts as attended. Leave is left out of the percentage.</div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <div><h1 id="title">Dashboard</h1><p class="sub" id="sub"></p></div>
+      <div class="top-actions">
+        <div class="field"><label for="classSel" class="lbl">Class</label><select id="classSel"></select></div>
+        <button class="btn" id="newClass" type="button">New class</button>
+      </div>
+    </header>
+    <section id="view" aria-live="polite"></section>
+  </main>
+</div>
+<div id="modal-root" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
